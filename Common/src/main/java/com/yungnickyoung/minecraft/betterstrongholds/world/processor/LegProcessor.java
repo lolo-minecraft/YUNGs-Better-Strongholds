@@ -67,7 +67,7 @@ public class LegProcessor extends StructureProcessor implements ISafeWorldModifi
                     && mutable.getY() < levelReader.getMaxY()
                     && (currBlockState.isAir() || !levelReader.getFluidState(mutable).isEmpty())) {
                 // Place block in vertical pillar
-                levelReader.getChunk(mutable).setBlockState(mutable, stoneBrickSelector.get(randomSource), false);
+                levelReader.getChunk(mutable).setBlockState(mutable, stoneBrickSelector.get(randomSource), 2);
 
                 // Generate rafters
                 if (yBelow == 1) {
